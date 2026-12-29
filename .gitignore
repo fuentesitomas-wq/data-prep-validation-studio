@@ -1,0 +1,34 @@
+# Python & Backend
+backend/.venv/
+backend/.sessions/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.pkl
+*.pkl.tmp
+*.log
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-error.log*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.local
+
+# Outputs locales de prueba en raíz
+/*_sanas.xlsx
+/cleaning_audit.md
+/cleaning_recipe.json
+/pipeline_limpieza.py
+

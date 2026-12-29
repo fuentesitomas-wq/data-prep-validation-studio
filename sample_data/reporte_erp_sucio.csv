@@ -1,0 +1,29 @@
+REPORTE DE VENTAS MENSUAL - EXPORTACION ERP
+Fecha Emision: 24/11/2026
+
+ID_Venta;Cliente;RUT_Cliente;Monto_Bruto;Estado;;Observaciones
+1001;José Pérez;12.345.678-9;$ 1.250.500;PAGADA;;Despacho en Camión refrigerado
+1002;Comercial Ñuñoa Ltda.;76.432.198-K;$ 890.000;PAGADA;;
+1003;Transportes Biobío S.A.;96.512.340-2;$ 2.450.000;EMITIDA;;Entrega sucursal Concepción
+1004;María González;14.876.543-1;$ 340.990;PAGADA;;
+1005;Ferretería Valparaíso;77.123.456-8;$ 1.780.250;EMITIDA;;Cliente solicitó factura electrónica
+1006;Andrés Muñoz;15.234.567-4;$ 520.000;PAGADA;;
+1007;Agrícola Curicó SpA;76.890.123-5;$ 3.120.000;PAGADA;;Envío en Camión tolva
+1008;Clínica Ñuñoa Salud;96.234.890-1;$ 4.650.000;EMITIDA;;
+1009;Sofía Ramírez;;$ 215.000;PAGADA;;Falta validar RUT
+1010;Logística Maipú Ltda.;76.555.444-3;$ 1.940.000;PAGADA;;
+1011;Distribuidora Los Ángeles;77.888.999-0;$ 760.500;ANULADA;;Nota de crédito emitida
+1012;Carlos Peña;13.456.789-2;PENDIENTE;EMITIDA;;Monto en revisión contable
+1013;Inmobiliaria Providencia;96.777.111-6;$ 5.890.000;PAGADA;;
+1014;Panadería San José;76.111.222-9;$ 430.000;PAGADA;;Despacho temprano en Ñuñoa
+1015;Héctor Ibáñez;16.789.012-3;$ 980.000;EMITIDA;;
+1016;Importadora Pacífico S.A.;96.333.222-7;$ 2.150.000;PAGADA;;
+1017;Taller Mecánico Aragón;76.999.888-4;$ 615.000;PAGADA;;Repuesto para Camión 3/4
+1018;Verónica Núñez;;$ 1.120.000;EMITIDA;;
+1019;Servicios Eléctricos Quillón;77.444.555-2;$ 845.000;PAGADA;;
+1020;Cristián Álvarez;17.654.321-8;$ 390.000;PAGADA;;
+1021;Bodegas Chiloé SpA;76.222.333-1;$ 2.780.000;EMITIDA;;Requiere confirmación logística
+1022;Mueblería Ñuñoa Sur;77.666.777-5;$ 1.340.000;PAGADA;;
+1023;Patricia Córdova;11.987.654-0;$ 475.000;PAGADA;;
+1024;Constructora Araucanía;96.444.333-9;$ 6.420.000;EMITIDA;;Obra en Temuco - Camión grúa
+1025;José Pérez;12.345.678-9;$ 1.050.000;PAGADA;;
