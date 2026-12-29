@@ -33,6 +33,7 @@ Simula cualquier transformación sobre una copia segura en memoria mostrando fil
 Al finalizar una sesión, el estudio genera documentación reproducible con el antes/después del Health Score, la bitácora cronológica de pasos y el checklist *Human-in-the-Loop* de celdas pendientes:
 
 - [Ver reporte de auditoría generado (sample_cleaning_audit.md)](docs/sample_cleaning_audit.md)
+* [Manual de Usuario y Arquitectura Operativa (v1.0)](docs/USER_MANUAL.md)
 
 <details>
 <summary>Ver tema alternativo: Dark Tech Noir</summary>
